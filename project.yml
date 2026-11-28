@@ -1,0 +1,38 @@
+name: FocusTomato
+options:
+  bundleIdPrefix: com.ev
+  deploymentTarget:
+    iOS: "17.0"
+    macOS: "14.0"
+  createIntermediateGroups: true
+  developmentLanguage: zh-Hans
+
+packages:
+  FocusCore:
+    path: FocusCore
+
+targets:
+  FocusTomato:
+    type: application
+    supportedDestinations: [iOS, macOS]
+    sources:
+      - path: FocusTomato
+    dependencies:
+      - package: FocusCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ev.focustomato
+        PRODUCT_NAME: FocusTomato
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: 专注番茄
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSCalendarsUsageDescription: "读取你的日程以避开忙碌时段，并把专注记录写入「专注」日历。"
+        INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription: "读取你的日程以避开忙碌时段，并把专注记录写入「专注」日历。"
+        INFOPLIST_KEY_NSCalendarsWriteOnlyAccessUsageDescription: "把专注记录写入「专注」日历。"
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
+        "CODE_SIGN_STYLE[sdk=macosx*]": Manual
+        "CODE_SIGN_IDENTITY[sdk=macosx*]": "-"
+        ENABLE_PREVIEWS: YES

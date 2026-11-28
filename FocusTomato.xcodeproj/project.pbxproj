@@ -1,0 +1,512 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0184F2EA0DB3DA1751F969B1 /* MenuBarTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9A6A8FFBD388F7FDE5705F8 /* MenuBarTimerView.swift */; };
+		026F6494816070E11A64AA47 /* FocusTomatoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83A2E26660A45E489AE74089 /* FocusTomatoApp.swift */; };
+		10E13C09440BA101F70271FA /* TaskEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 688D3E63374AB17E428EDC3E /* TaskEditorView.swift */; };
+		134F7A1119BCCE7B2848E552 /* TimerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C40CF1F04630BBE17585E5 /* TimerViewModel.swift */; };
+		1C1715759AF01CA7D32B2979 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B26060FE3E620A9EE6E91976 /* CalendarView.swift */; };
+		2B7CB5978D454BD80E8D5BFD /* StartSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F115C9DBB4B5EA7F40485FF /* StartSheet.swift */; };
+		50BDA8692261FEE9E134F7B9 /* TimetableCleanupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 974F596CFA390ED7C280D606 /* TimetableCleanupView.swift */; };
+		5C8194AEDAE8734A185F883E /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 143B2A9E2FCEBE67A2186880 /* RootView.swift */; };
+		721DC82271373E902481EB4C /* FocusCore in Frameworks */ = {isa = PBXBuildFile; productRef = 39C2DDBE208E003BFAD60394 /* FocusCore */; };
+		7BCEC930DFE5B9BC7A25FA3A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BC9B444C9246C6F9B20D75B /* SettingsView.swift */; };
+		8D44C7CB78A334EE6BC7C944 /* SemesterSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9529C31BCB9446462E2A01F /* SemesterSettingsView.swift */; };
+		90BCCCF8F07C5387E4B61D26 /* TaskListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9497DBBAE4829BC9F86F2DC /* TaskListView.swift */; };
+		B3A4A62CE4C161D56A53B59A /* ProgressRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A53B4B1D765E18231596D81 /* ProgressRing.swift */; };
+		B67B66DD1BA5A7A9FA546FA6 /* TimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980BCC29D15C215676CA8BC0 /* TimerView.swift */; };
+		C6431D4B31025EE19877A3F2 /* DeadlineRemainingText.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE958A0D5D5D97B8E5BAAF3E /* DeadlineRemainingText.swift */; };
+		CF1DDAD2728D6282FFB21C2C /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E802290A4DDB5463234B2D5D /* StatsView.swift */; };
+		D7E54C0D473DE9DED2A8CC87 /* TimetableOCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF4FFCB81FE48C5655B5FC5D /* TimetableOCRService.swift */; };
+		D9099B993DBEED1020013270 /* ImportWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746FFF6E3ECD0E0E7EF24E83 /* ImportWindowController.swift */; };
+		DD30BD9647DF97D9A4B96EAC /* CourseEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6BB03659F92EB88FB4FA13E /* CourseEditorView.swift */; };
+		E1B8D28A99D792FC3F81BE8A /* TaskDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F975CCAF6FCDB9F2B5AD9FB2 /* TaskDetailView.swift */; };
+		EE46C653FB00648B4718B22D /* TimetableImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8048D50276B0DF0D68336AD6 /* TimetableImportView.swift */; };
+		EED94781859A3F4E915A10B7 /* DeadlineText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B9C082F59DAFEAE76EA233D /* DeadlineText.swift */; };
+		F1661FD1063526EA66734BB7 /* TimetableTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40D8A058DDC45FF237132656 /* TimetableTabView.swift */; };
+		FAFD28E13E5AC78133B9CBD2 /* CalendarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60FDF641E38A7E04EAFD96E9 /* CalendarService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0B9C082F59DAFEAE76EA233D /* DeadlineText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeadlineText.swift; sourceTree = "<group>"; };
+		143B2A9E2FCEBE67A2186880 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		40D8A058DDC45FF237132656 /* TimetableTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimetableTabView.swift; sourceTree = "<group>"; };
+		4F115C9DBB4B5EA7F40485FF /* StartSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartSheet.swift; sourceTree = "<group>"; };
+		5BC9B444C9246C6F9B20D75B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		60FDF641E38A7E04EAFD96E9 /* CalendarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarService.swift; sourceTree = "<group>"; };
+		688D3E63374AB17E428EDC3E /* TaskEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskEditorView.swift; sourceTree = "<group>"; };
+		73DC3D1999BCAC7B09F86821 /* FocusTomato.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = FocusTomato.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		746FFF6E3ECD0E0E7EF24E83 /* ImportWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportWindowController.swift; sourceTree = "<group>"; };
+		7A53B4B1D765E18231596D81 /* ProgressRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressRing.swift; sourceTree = "<group>"; };
+		8048D50276B0DF0D68336AD6 /* TimetableImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimetableImportView.swift; sourceTree = "<group>"; };
+		83A2E26660A45E489AE74089 /* FocusTomatoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusTomatoApp.swift; sourceTree = "<group>"; };
+		974F596CFA390ED7C280D606 /* TimetableCleanupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimetableCleanupView.swift; sourceTree = "<group>"; };
+		980BCC29D15C215676CA8BC0 /* TimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerView.swift; sourceTree = "<group>"; };
+		B26060FE3E620A9EE6E91976 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		B9529C31BCB9446462E2A01F /* SemesterSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SemesterSettingsView.swift; sourceTree = "<group>"; };
+		BE958A0D5D5D97B8E5BAAF3E /* DeadlineRemainingText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeadlineRemainingText.swift; sourceTree = "<group>"; };
+		C9A6A8FFBD388F7FDE5705F8 /* MenuBarTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarTimerView.swift; sourceTree = "<group>"; };
+		D8C40CF1F04630BBE17585E5 /* TimerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerViewModel.swift; sourceTree = "<group>"; };
+		E802290A4DDB5463234B2D5D /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		E9497DBBAE4829BC9F86F2DC /* TaskListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskListView.swift; sourceTree = "<group>"; };
+		F026B09DDFF789359568D97E /* FocusCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = FocusCore; path = FocusCore; sourceTree = SOURCE_ROOT; };
+		F6BB03659F92EB88FB4FA13E /* CourseEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseEditorView.swift; sourceTree = "<group>"; };
+		F975CCAF6FCDB9F2B5AD9FB2 /* TaskDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskDetailView.swift; sourceTree = "<group>"; };
+		FF4FFCB81FE48C5655B5FC5D /* TimetableOCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimetableOCRService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DC7C9C84A3D4F12B0253DBE2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				721DC82271373E902481EB4C /* FocusCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3825397844AABA1FA12B5365 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				F026B09DDFF789359568D97E /* FocusCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		45DACB59B4EA450C69ECAF55 /* Timer */ = {
+			isa = PBXGroup;
+			children = (
+				7A53B4B1D765E18231596D81 /* ProgressRing.swift */,
+				5BC9B444C9246C6F9B20D75B /* SettingsView.swift */,
+				4F115C9DBB4B5EA7F40485FF /* StartSheet.swift */,
+				980BCC29D15C215676CA8BC0 /* TimerView.swift */,
+				D8C40CF1F04630BBE17585E5 /* TimerViewModel.swift */,
+			);
+			path = Timer;
+			sourceTree = "<group>";
+		};
+		49424936CDC7D1BA6E3A87B0 /* MenuBar */ = {
+			isa = PBXGroup;
+			children = (
+				C9A6A8FFBD388F7FDE5705F8 /* MenuBarTimerView.swift */,
+			);
+			path = MenuBar;
+			sourceTree = "<group>";
+		};
+		505D2023E184E7A08290D071 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				73DC3D1999BCAC7B09F86821 /* FocusTomato.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		670E80EC5F10108ED0C66406 /* FocusTomato */ = {
+			isa = PBXGroup;
+			children = (
+				83A2E26660A45E489AE74089 /* FocusTomatoApp.swift */,
+				143B2A9E2FCEBE67A2186880 /* RootView.swift */,
+				CA0C63F70DFA9DBC457C2C5B /* Features */,
+				49424936CDC7D1BA6E3A87B0 /* MenuBar */,
+				D75EC5E57E394FE4F6C70F10 /* Shared */,
+			);
+			path = FocusTomato;
+			sourceTree = "<group>";
+		};
+		80711A4802C73790A2C6DBD4 /* Timetable */ = {
+			isa = PBXGroup;
+			children = (
+				F6BB03659F92EB88FB4FA13E /* CourseEditorView.swift */,
+				746FFF6E3ECD0E0E7EF24E83 /* ImportWindowController.swift */,
+				B9529C31BCB9446462E2A01F /* SemesterSettingsView.swift */,
+				974F596CFA390ED7C280D606 /* TimetableCleanupView.swift */,
+				8048D50276B0DF0D68336AD6 /* TimetableImportView.swift */,
+				FF4FFCB81FE48C5655B5FC5D /* TimetableOCRService.swift */,
+				40D8A058DDC45FF237132656 /* TimetableTabView.swift */,
+			);
+			path = Timetable;
+			sourceTree = "<group>";
+		};
+		97FF14202DE483252181021A /* Calendar */ = {
+			isa = PBXGroup;
+			children = (
+				60FDF641E38A7E04EAFD96E9 /* CalendarService.swift */,
+				B26060FE3E620A9EE6E91976 /* CalendarView.swift */,
+			);
+			path = Calendar;
+			sourceTree = "<group>";
+		};
+		AF1F59BBA8FD4A9DB1E0D886 = {
+			isa = PBXGroup;
+			children = (
+				670E80EC5F10108ED0C66406 /* FocusTomato */,
+				3825397844AABA1FA12B5365 /* Packages */,
+				505D2023E184E7A08290D071 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CA0C63F70DFA9DBC457C2C5B /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				97FF14202DE483252181021A /* Calendar */,
+				E93C3AACBB1E81D5A9888661 /* Stats */,
+				FF6FA19A2E5088902E4DA7A2 /* Tasks */,
+				45DACB59B4EA450C69ECAF55 /* Timer */,
+				80711A4802C73790A2C6DBD4 /* Timetable */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		D75EC5E57E394FE4F6C70F10 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				BE958A0D5D5D97B8E5BAAF3E /* DeadlineRemainingText.swift */,
+				0B9C082F59DAFEAE76EA233D /* DeadlineText.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		E93C3AACBB1E81D5A9888661 /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				E802290A4DDB5463234B2D5D /* StatsView.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+		FF6FA19A2E5088902E4DA7A2 /* Tasks */ = {
+			isa = PBXGroup;
+			children = (
+				F975CCAF6FCDB9F2B5AD9FB2 /* TaskDetailView.swift */,
+				688D3E63374AB17E428EDC3E /* TaskEditorView.swift */,
+				E9497DBBAE4829BC9F86F2DC /* TaskListView.swift */,
+			);
+			path = Tasks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4D56FA044D509BA929710216 /* FocusTomato */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 626A98C26E4349F91CC6148F /* Build configuration list for PBXNativeTarget "FocusTomato" */;
+			buildPhases = (
+				BCA48B5E20E438A1ABF8422C /* Sources */,
+				DC7C9C84A3D4F12B0253DBE2 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FocusTomato;
+			packageProductDependencies = (
+				39C2DDBE208E003BFAD60394 /* FocusCore */,
+			);
+			productName = FocusTomato;
+			productReference = 73DC3D1999BCAC7B09F86821 /* FocusTomato.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BB680AE74B8479A0F6519538 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					4D56FA044D509BA929710216 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 13F2611B609E6ECA2E46623E /* Build configuration list for PBXProject "FocusTomato" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = AF1F59BBA8FD4A9DB1E0D886;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D4AA1769CC13B15EDEF64690 /* XCLocalSwiftPackageReference "FocusCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 505D2023E184E7A08290D071 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4D56FA044D509BA929710216 /* FocusTomato */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BCA48B5E20E438A1ABF8422C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAFD28E13E5AC78133B9CBD2 /* CalendarService.swift in Sources */,
+				1C1715759AF01CA7D32B2979 /* CalendarView.swift in Sources */,
+				DD30BD9647DF97D9A4B96EAC /* CourseEditorView.swift in Sources */,
+				C6431D4B31025EE19877A3F2 /* DeadlineRemainingText.swift in Sources */,
+				EED94781859A3F4E915A10B7 /* DeadlineText.swift in Sources */,
+				026F6494816070E11A64AA47 /* FocusTomatoApp.swift in Sources */,
+				D9099B993DBEED1020013270 /* ImportWindowController.swift in Sources */,
+				0184F2EA0DB3DA1751F969B1 /* MenuBarTimerView.swift in Sources */,
+				B3A4A62CE4C161D56A53B59A /* ProgressRing.swift in Sources */,
+				5C8194AEDAE8734A185F883E /* RootView.swift in Sources */,
+				8D44C7CB78A334EE6BC7C944 /* SemesterSettingsView.swift in Sources */,
+				7BCEC930DFE5B9BC7A25FA3A /* SettingsView.swift in Sources */,
+				2B7CB5978D454BD80E8D5BFD /* StartSheet.swift in Sources */,
+				CF1DDAD2728D6282FFB21C2C /* StatsView.swift in Sources */,
+				E1B8D28A99D792FC3F81BE8A /* TaskDetailView.swift in Sources */,
+				10E13C09440BA101F70271FA /* TaskEditorView.swift in Sources */,
+				90BCCCF8F07C5387E4B61D26 /* TaskListView.swift in Sources */,
+				B67B66DD1BA5A7A9FA546FA6 /* TimerView.swift in Sources */,
+				134F7A1119BCCE7B2848E552 /* TimerViewModel.swift in Sources */,
+				50BDA8692261FEE9E134F7B9 /* TimetableCleanupView.swift in Sources */,
+				EE46C653FB00648B4718B22D /* TimetableImportView.swift in Sources */,
+				D7E54C0D473DE9DED2A8CC87 /* TimetableOCRService.swift in Sources */,
+				F1661FD1063526EA66734BB7 /* TimetableTabView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		087D36F634CD105BD051B47A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		5A059743B796B12A4514FE09 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				"CODE_SIGN_STYLE[sdk=macosx*]" = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "专注番茄";
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "读取你的日程以避开忙碌时段，并把专注记录写入「专注」日历。";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "读取你的日程以避开忙碌时段，并把专注记录写入「专注」日历。";
+				INFOPLIST_KEY_NSCalendarsWriteOnlyAccessUsageDescription = "把专注记录写入「专注」日历。";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ev.focustomato;
+				PRODUCT_NAME = FocusTomato;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		614D03B212BC277E542BBABF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				"CODE_SIGN_STYLE[sdk=macosx*]" = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "专注番茄";
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "读取你的日程以避开忙碌时段，并把专注记录写入「专注」日历。";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "读取你的日程以避开忙碌时段，并把专注记录写入「专注」日历。";
+				INFOPLIST_KEY_NSCalendarsWriteOnlyAccessUsageDescription = "把专注记录写入「专注」日历。";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ev.focustomato;
+				PRODUCT_NAME = FocusTomato;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8038D525998391AC3616C181 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		13F2611B609E6ECA2E46623E /* Build configuration list for PBXProject "FocusTomato" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				087D36F634CD105BD051B47A /* Debug */,
+				8038D525998391AC3616C181 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		626A98C26E4349F91CC6148F /* Build configuration list for PBXNativeTarget "FocusTomato" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				614D03B212BC277E542BBABF /* Debug */,
+				5A059743B796B12A4514FE09 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		D4AA1769CC13B15EDEF64690 /* XCLocalSwiftPackageReference "FocusCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = FocusCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		39C2DDBE208E003BFAD60394 /* FocusCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FocusCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = BB680AE74B8479A0F6519538 /* Project object */;
+}

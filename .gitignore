@@ -1,0 +1,44 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Icon?
+
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcarchive
+
+# Swift Package Manager
+.build/
+.build-tmp/
+.swiftpm/
+.netrc
+
+# 本地需求 / 设计草稿（不随开源仓库发布）
+需求确认*.md
+设计与任务拆分*.md
+
+# 签名与凭证
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+DeveloperID_*
+AuthKey_*.p8
+.env
+Secrets.plist
+
+# 本地产物 / 临时文件
+dist/
+*.log
+*.tmp
