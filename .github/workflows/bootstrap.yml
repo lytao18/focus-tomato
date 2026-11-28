@@ -1,0 +1,32 @@
+name: Bootstrap source import
+
+on: push
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download source archive
+        run: |
+          curl -fL -o /tmp/src.zip "https://aka.doubaocdn.com/s/GwIb5Gv0Le"
+          mkdir -p /tmp/out
+          unzip -q /tmp/src.zip -d /tmp/out
+
+      - name: Copy files into repository
+        run: |
+          cp -R /tmp/out/focus-tomato/. .
+          rm -f .github/workflows/bootstrap.yml
+          rm -rf .git/hooks
+
+      - name: Commit and push
+        run: |
+          git config user.name "FocusTomato"
+          git config user.email "focus-tomato@users.noreply.github.com"
+          git add -A
+          git commit -m "Initial commit: FocusTomato source" || true
+          git push
