@@ -23,6 +23,7 @@
 		B67B66DD1BA5A7A9FA546FA6 /* TimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 980BCC29D15C215676CA8BC0 /* TimerView.swift */; };
 		C6431D4B31025EE19877A3F2 /* DeadlineRemainingText.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE958A0D5D5D97B8E5BAAF3E /* DeadlineRemainingText.swift */; };
 		CF1DDAD2728D6282FFB21C2C /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E802290A4DDB5463234B2D5D /* StatsView.swift */; };
+		B4E5F6A7B8C9D0E1F2A3B4C5 /* EditSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6789012345678 /* EditSessionView.swift */; };
 		D7E54C0D473DE9DED2A8CC87 /* TimetableOCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF4FFCB81FE48C5655B5FC5D /* TimetableOCRService.swift */; };
 		D9099B993DBEED1020013270 /* ImportWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746FFF6E3ECD0E0E7EF24E83 /* ImportWindowController.swift */; };
 		DD30BD9647DF97D9A4B96EAC /* CourseEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6BB03659F92EB88FB4FA13E /* CourseEditorView.swift */; };
@@ -54,6 +55,7 @@
 		C9A6A8FFBD388F7FDE5705F8 /* MenuBarTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarTimerView.swift; sourceTree = "<group>"; };
 		D8C40CF1F04630BBE17585E5 /* TimerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerViewModel.swift; sourceTree = "<group>"; };
 		E802290A4DDB5463234B2D5D /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6789012345678 /* EditSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditSessionView.swift; sourceTree = "<group>"; };
 		E9497DBBAE4829BC9F86F2DC /* TaskListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskListView.swift; sourceTree = "<group>"; };
 		F026B09DDFF789359568D97E /* FocusCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = FocusCore; path = FocusCore; sourceTree = SOURCE_ROOT; };
 		F6BB03659F92EB88FB4FA13E /* CourseEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseEditorView.swift; sourceTree = "<group>"; };
@@ -178,6 +180,7 @@
 			isa = PBXGroup;
 			children = (
 				E802290A4DDB5463234B2D5D /* StatsView.swift */,
+				A1B2C3D4E5F6789012345678 /* EditSessionView.swift */,
 			);
 			path = Stats;
 			sourceTree = "<group>";
@@ -269,6 +272,7 @@
 				7BCEC930DFE5B9BC7A25FA3A /* SettingsView.swift in Sources */,
 				2B7CB5978D454BD80E8D5BFD /* StartSheet.swift in Sources */,
 				CF1DDAD2728D6282FFB21C2C /* StatsView.swift in Sources */,
+				B4E5F6A7B8C9D0E1F2A3B4C5 /* EditSessionView.swift in Sources */,
 				E1B8D28A99D792FC3F81BE8A /* TaskDetailView.swift in Sources */,
 				10E13C09440BA101F70271FA /* TaskEditorView.swift in Sources */,
 				90BCCCF8F07C5387E4B61D26 /* TaskListView.swift in Sources */,
