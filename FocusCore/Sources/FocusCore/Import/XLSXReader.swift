@@ -489,12 +489,10 @@ private final class SheetParser: NSObject, XMLParserDelegate {
     static func position(of ref: String) -> (row: Int, col: Int) {
         var col = 0
         var row = 0
-        var seenDigit = false
         for scalar in ref.uppercased().unicodeScalars {
             if CharacterSet.uppercaseLetters.contains(scalar) {
                 col = col * 26 + Int(scalar.value) - 64
             } else if CharacterSet.decimalDigits.contains(scalar) {
-                seenDigit = true
                 row = row * 10 + Int(scalar.value) - 48
             }
         }
